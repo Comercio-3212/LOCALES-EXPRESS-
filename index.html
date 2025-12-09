@@ -1419,6 +1419,7 @@ if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
             if (results.length === 1) {
                 legajoInput.value = '';
                 searchResultDiv.innerHTML = '';
+                document.getElementById('status').style.display='none';
                 displayEmployeeProfile(results[0]);
                 return;
             }
@@ -1486,3 +1487,4 @@ if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
     </script>
 
 </html>
+
